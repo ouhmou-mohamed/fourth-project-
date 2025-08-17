@@ -1,0 +1,108 @@
+* {
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+}
+
+:root {
+    --Green-500: hsl(158, 36%, 37%);
+    --Green-700: hsl(158, 42%, 18%);
+    --Black: hsl(212, 21%, 14%);
+    --Grey: hsl(228, 12%, 48%);
+    --Cream: hsl(30, 38%, 92%);
+    --White: hsl(0, 0%, 100%);
+}
+
+@import url('https://fonts.googleapis.com/css2?family=Montserrat:ital,wght@0,100..900;1,100..900&display=swap');
+/*500 , 700*/
+/*font-family: "Montserrat", sans-serif;*/
+
+@import url('https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,100..900;1,9..144,100..900&display=swap');
+/*700*/
+/*font-family: "Fraunces", serif;*/
+
+p {
+    font-size: 14px;
+}
+
+body {
+    background-color: var(--Cream);
+}
+
+.container {
+    max-width: 500px;
+    background-color: var(--White);
+    display: flex;
+    border-radius: 10px;
+    margin: 100px auto;
+    box-shadow: rgba(0, 0, 0, 0.35) 0px 5px 15px;
+}
+
+.logo {
+    width: 50%;
+    border-top-left-radius: 10px;
+    border-bottom-left-radius: 10px;
+}
+
+.content .title {
+    font-family: "Montserrat", sans-serif;
+    text-transform: uppercase;
+    color: var(--Grey);
+    font-weight: 700;
+    letter-spacing: 2px;
+    padding: 20px 0 20px 30px;
+}
+
+.content .sub-title {
+    color: var(--Black);
+    font-family: "Fraunces", serif;
+    padding: 0 30px 30px 30px;
+    font-weight: 700;
+}
+
+.content .description {
+    color: var(--Grey);
+    padding: 0 30px 30px 30px;
+    font-family: "Montserrat", sans-serif;
+    font-weight: 500;
+    line-height: 1.5;
+}
+
+.content .prices {
+    display: flex;
+    padding: 0 50px 30px 30px;
+    align-items: center;
+    justify-content: space-between;
+}
+
+.price-1 {
+    color: var(--Green-500);
+} 
+
+.price-2 {
+    color: var(--Green-700);
+    text-decoration: line-through;
+}
+
+.btn {
+    margin: 0 0 30px 30px;
+    border: none;
+    background-color: var(--Green-500);
+    color: var(--White);
+    padding: 12px 45px;
+    display: flex;
+    align-items: center;
+    cursor: pointer;
+    font-family: "Montserrat", sans-serif;
+    font-weight: 700;
+    border-radius: 10px;
+    transition:.7s;
+}
+
+.btn:hover {
+    background-color: var(--Green-700);
+}
+
+.icon {
+    margin-right: 10px;
+}
